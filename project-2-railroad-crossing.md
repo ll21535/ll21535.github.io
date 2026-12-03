@@ -45,11 +45,8 @@ Code description: when you press the spacebar, it connects your robot, and there
 
 
 
-
-
-
-
 * **Demonstration Video:**
+  
  https://drive.google.com/file/d/1UabqmzkpEW9ugQ4Nt6bAgyLbBQVYKVBw/view?usp=sharing
 
   

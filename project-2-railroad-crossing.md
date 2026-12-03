@@ -46,6 +46,9 @@ Code description: when you press the spacebar, it connects your robot, and there
 
 
 
+
+
+
 * **Demonstration Video:**
  https://drive.google.com/file/d/1UabqmzkpEW9ugQ4Nt6bAgyLbBQVYKVBw/view?usp=sharing
 
@@ -72,7 +75,7 @@ So I decided to change the time to 2.5 seconds for the red light and changed the
 * Opens the gate letting pedestrians know it is clear to walk
 * Then turns green the moment the train fully passes by
 
-## Final Product
+## Final Product Video
 https://drive.google.com/file/d/1feLBPrLYj3Z_wh-8nPBoRbKMUVPMt7To/view?usp=sharing
 ---
 

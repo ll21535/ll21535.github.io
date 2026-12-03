@@ -78,6 +78,14 @@ https://drive.google.com/file/d/1feLBPrLYj3Z_wh-8nPBoRbKMUVPMt7To/view?usp=shari
 
 ## Reflection
 * **What I learned:**
+  
+* I learned that coding takes a long time but can have good outcomes.
+  
 * **What was challenging:**
-* **What I would improve:** 
-* **My personal contribution:** 
+
+*Surprisingly wiring the colored wires correctly, luckily I had a classmate guide me in the right direction which allowed me to put my wires in the green slots. 
+
+* **What I would improve:**
+
+* The gate design for the railroad itself, a single piece of cardboard does the trick, but I could've done better personally.
+

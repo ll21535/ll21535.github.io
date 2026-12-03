@@ -44,14 +44,14 @@ Plugged the light in
 Code description: when you press the spacebar, it connects your robot, and there's a little floating block at the top that just shows how far away things are from your sensor so you can test it. Once you hit the green flag, the main loop starts watching the distance sensor, and if a train gets closer than 15 centimeters, it saves the date, time, and speed to a list, drops the crossing gate down to 90 degrees and makes the light flash red while playing a warning beep. When the train isn't there, it lifts the gate back up to 0 degrees. 
 
 
-* **Demonstration Video:**
 
+
+* **Demonstration Video:**
  https://drive.google.com/file/d/1UabqmzkpEW9ugQ4Nt6bAgyLbBQVYKVBw/view?usp=sharing
 
   
 ### Snap! Project Link
-* **[Click here to view our live Snap! Program]([Paste your working, shared Snap! URL here])**
-
+https://snap.berkeley.edu/snap/snap.html#present:Username=lvhs6&ProjectName=U2L2R%20Railroad%20Crossing
 ---
 
 ## How It Works
@@ -66,14 +66,18 @@ So I decided to change the time to 2.5 seconds for the red light and changed the
 
 
 
-* **Summary of Final State:** [Note everything that works properly. If anything is unfinished or broken, clearly explain what you accomplished, what went wrong, and what remains to be done].
+* **Summary of Final State:**
+* Train is detected the moment it passes by
+* Flashes red light that lets pedestrians walk past
+* Opens the gate letting pedestrians know it is clear to walk
+* Then turns green the moment the train fully passes by
 
 ## Final Product
-[Insert photos of the finished build]
+https://drive.google.com/file/d/1feLBPrLYj3Z_wh-8nPBoRbKMUVPMt7To/view?usp=sharing
 ---
 
 ## Reflection
-* **What I learned:** [Key takeaways about robotics, wiring, or Snap! programming].
-* **What was challenging:** [The hardest part of the build or coding process].
-* **What I would improve:** [One thing you would change with more time or materials].
-* **My personal contribution:** [Specific tasks you handled, such as wiring, cardboard engineering, coding, or documentation].
+* **What I learned:**
+* **What was challenging:**
+* **What I would improve:** 
+* **My personal contribution:** 
